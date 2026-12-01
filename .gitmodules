@@ -1,0 +1,6 @@
+[submodule "food_pagamentos"]
+	path = food_pagamentos
+	url = https://github.com/Jonnathan2020/food_pagamentos.git
+[submodule "food_server"]
+	path = food_server
+	url = https://github.com/Jonnathan2020/food_server.git
